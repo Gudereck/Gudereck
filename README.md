@@ -1,132 +1,101 @@
 # 👋 Olá, sou o Gustavo de Deus
 
-💻 Desenvolvedor focado em **Backend** (Java + Spring Boot)
+🖥️ Em transição de **Suporte Técnico** para **Infraestrutura & DevOps**
+🛠️ Técnico de Suporte e Manutenção na TSI (desde 2024)
 🎓 Técnico em Informática para Internet – CEFET-MG
-🎓 Estudante de Sistemas de Informação – Anhanguera (Divinópolis-MG)
-🛠️ Técnico de Suporte e Manutenção na TSI
-📍 Divinópolis, MG – Brasil
+🎓 Estudante de Sistemas de Informação – Anhanguera
+📍 Divinópolis, MG – Brasil · aberto a vagas remotas ou em Belo Horizonte
 
 ---
 
 # 🔗 Contato
 
-[![Portfólio](https://img.shields.io/badge/Portfólio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://gustavo-portifolio-vert.vercel.app/)
+[![Portfólio](https://img.shields.io/badge/Portfólio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portifolio-devops-sand.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gustavo-de-deus-86773023b)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/gudereck01)
 [![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gustavorezende307@gmail.com)
 
 ---
 
 # 👨‍💻 Sobre mim
 
-Sou um desenvolvedor backend em formação, migrando da área de suporte técnico para o desenvolvimento de software. Construo APIs REST em **Java com Spring Boot**, aplicando arquitetura em camadas, **Spring Security**, **Docker** e bancos relacionais do design ao deploy.
+Trabalho no dia a dia com suporte técnico: manutenção de máquinas, **redes, firewall** e resolução de problemas em ambiente real. Foi automatizando essas tarefas que me aproximei de infraestrutura e DevOps.
 
-Hoje meu projeto principal é um **ERP para lojas de roupas** (Spring Boot 4 + Vue 3 + PostgreSQL). Também desenvolvo sites para pequenos negócios e clientes locais, o que me dá contato com o ciclo completo: levantamento com o cliente, desenvolvimento e publicação.
+Uso **Linux** como sistema principal, **conteinerizo** meus projetos com Docker e Docker Compose, administro uma **VPS** própria e publico aplicações em produção. Meu foco agora é aprofundar em **cloud (AWS)**, automação e boas práticas de deploy.
 
-Meu objetivo é conquistar minha **primeira oportunidade como desenvolvedor backend** e seguir evoluindo com desafios práticos.
+Busco uma vaga de **DevOps Jr, Cloud Jr ou estágio em infraestrutura**.
 
 ---
 
-# 🧠 Stack
+# 🧰 Stack
 
-### Backend
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+### Infra & Sistemas
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Arch Linux](https://img.shields.io/badge/Arch_based_(CachyOS)-1793D1?style=for-the-badge&logo=archlinux&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![Redes](https://img.shields.io/badge/Redes_&_Firewall-4A4A4A?style=for-the-badge&logo=cisco&logoColor=white)
 
-### Banco de Dados
+### Containers & Deploy
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Docker Compose](https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![VPS](https://img.shields.io/badge/VPS_Hostinger-673DE6?style=for-the-badge&logo=hostinger&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+
+### Automação & Scripts
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+### Bancos de dados que opero
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
 
-### Frontend
-![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-
-### DevOps & Ferramentas
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+### 📚 Estudando agora
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI/CD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux_Admin-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ---
 
 # 📌 Projetos em Destaque
 
-## 🛍️ Sistema ERP – Gestão para lojas de roupas *(em desenvolvimento)*
-ERP web para lojas de moda: cada lojista tem sua empresa, com uma ou mais lojas, e usa o sistema pelo navegador. Trata o que é próprio do ramo: produtos com **grade de cor e tamanho** (SKU e código de barras por variação), troca com vale-troca, condicional e comissão por vendedor. Já funcionam de ponta a ponta o cadastro da empresa, login com sessão persistente, gestão de lojas e usuários com **4 papéis e permissões** (dono, gerente, vendedor, caixa) e o catálogo.
+## 🧰 Caixa de Ferramentas de Suporte (PowerShell)
+Script que uso no trabalho para **diagnosticar, limpar, reparar e preparar máquinas Windows**. Checagem de saúde (SMART/desgaste do SSD, RAM, telas azuis, firewall e antivírus), **teste de rede passo a passo** que aponta onde a conexão quebra, reparo com DISM/SFC, fila de impressão, instalação e atualização de programas via **winget**, e backup/restauração de perfil.
 
-**Tecnologias:** Java 25, Spring Boot 4, Spring Security, JPA/Hibernate, Flyway, PostgreSQL 17, Vue 3, TypeScript, Pinia, PrimeVue · Testes com JUnit, Testcontainers e Vitest · Monólito modular.
+Tem modo `-Simular` (mostra o que faria sem mexer em nada), execução não interativa por parâmetros, logs e relatórios, **agendamento via Task Scheduler** e versão `.exe` portátil para pendrive.
 
-🔗 [Acessar Repositório](https://github.com/Gudereck/Sistema-ERP)
+**Tecnologias:** PowerShell, winget, DISM/SFC, Task Scheduler, PS2EXE.
 
-## 🏋️ Sistema de Gestão de Academia
-Sistema full-stack para academias: cadastro de alunos, professores, planos e equipamentos, matrícula e cobrança, e ficha de treino por dia da semana. Login com **4 perfis** (Administrador, Professor, Atendente e Aluno), cada um vendo só o que precisa, além de uma página pública de apresentação.
+🔗 [Acessar Repositório](https://github.com/Gudereck/Verifica-o-Pc)
 
-**Tecnologias:** Java 21, Spring Boot, Spring Security + JWT, PostgreSQL, React 19, Vite, Docker.
+## 🏋️ Sistema de Gestão de Academia — ambiente com Docker Compose
+Aplicação full-stack orquestrada com **Docker Compose** (API, frontend e PostgreSQL com **réplica de leitura**). Login com 4 perfis e controle de acesso.
+
+**Tecnologias:** Docker Compose, PostgreSQL (primário + réplica), Spring Boot, React.
 
 🔗 [Acessar Repositório](https://github.com/Gudereck/Projetoacdemia)
 
-## 🛠️ AtivoFlow – Gestão de Ativos e Chamados
-API RESTful para gestão de ativos de TI e de chamados de suporte técnico (abertura e encerramento). Possui regras de transição automática de status dos equipamentos, arquitetura em camadas e ambiente conteinerizado.
+## 🛠️ AtivoFlow — gestão de ativos de TI e chamados
+API para controle de **ativos de TI e chamados de suporte**, nascida da rotina do suporte técnico. Ambiente totalmente **conteinerizado** com Docker e Docker Compose.
 
-**Tecnologias:** Java 21, Spring Boot (Data JPA, Validation), PostgreSQL, Docker + Docker Compose, HTML/CSS/JavaScript.
+**Tecnologias:** Docker, Docker Compose, PostgreSQL, Java/Spring Boot.
 
 🔗 [Acessar Repositório](https://github.com/Gudereck/AtivoFlow)
 
-## 🏦 PVBanks – API de Gestão Financeira
-API RESTful para gerenciamento de finanças, construída com arquitetura em camadas e foco em Clean Code, com frontend em Angular.
-
-**Tecnologias:** Java 21, Spring Boot 3.x, MySQL, Angular, Lombok.
-
-🔗 [Acessar Repositório](https://github.com/Gudereck/PvBanks-FullStack)
-
 ---
 
-# 🗂️ Outros Projetos
+# 🌍 Aplicações publicadas
 
-| Projeto | Descrição | Tecnologias |
+| Projeto | O que fiz | Onde roda |
 |---|---|---|
-| [📝 Blog Pessoal](https://github.com/Gudereck/Blog-Pessoal) | Blog com painel administrativo protegido por login, feito em PHP puro, sem framework | PHP 8.2, PDO, MySQL/MariaDB |
-| [💰 Controle Financeiro](https://github.com/Gudereck/ProjetoFinanceiro) | Aplicação desktop de finanças com arquitetura em camadas | Java 21, Spring Boot, JavaFX, SQLite |
-| [🍔 Geladeira App](https://github.com/Gudereck/GeladeiraJava) | Gerenciador de alimentos com controle de validade (monorepo) | Spring Boot, HTML, CSS, JS |
-| [🌐 Leitor Crítico Web](https://github.com/Gudereck/Leitor-critico-web) | Rede social de resenhas de livros integrada à API do Google Books (projeto em grupo) | Node.js, MySQL, JavaScript |
-| [📱 Vertize](https://github.com/Gudereck/Vertize) | App mobile de controle financeiro pessoal *(em desenvolvimento)* | Kotlin, Jetpack Compose |
+| [Conceituar Contabilidade](https://conceituar.vercel.app) · [código](https://github.com/Gudereck/Conceituar) | Site de cliente, do desenvolvimento ao deploy e domínio | Vercel |
+| [Bixo Lab](https://bixolab.vercel.app) · [código](https://github.com/Gudereck/Bixolab) | Catálogo com pedido via WhatsApp | Vercel |
+| [Gilvan Nogueira – Advocacia](https://gilvan-nogueira.vercel.app) · [código](https://github.com/Gudereck/Gilvan-nogueira) | Site institucional | Vercel |
+| Sistema ERP *(em produção para um cliente)* · [demo](https://github.com/Gudereck/Vertize-ERP) | ERP para lojas de roupas | — |
 
 ---
 
-# 🌍 Sites para Clientes
+# 🎯 Objetivo
 
-| Site | Descrição | Tecnologias |
-|---|---|---|
-| [Conceituar Contabilidade](https://conceituar.vercel.app) · [código](https://github.com/Gudereck/Conceituar) | Landing page responsiva para escritório de contabilidade em Divinópolis/MG | HTML, CSS, JS, Three.js |
-| [Bixo Lab](https://bixolab.vercel.app) · [código](https://github.com/Gudereck/Bixolab) | Catálogo de camisetas de turma com pedido pelo WhatsApp | Astro, CSS, Three.js |
-| [Gilvan Nogueira – Advocacia](https://gilvan-nogueira.vercel.app) · [código](https://github.com/Gudereck/Gilvan-nogueira) | Site institucional para escritório de advocacia em Carmo do Cajuru/MG | HTML, CSS, JS |
+Conquistar minha primeira vaga em **DevOps, Cloud ou Infraestrutura**, levando a experiência prática de suporte para automação, containers e cloud.
 
----
-
-# 📊 Estatísticas GitHub
-
-<div align="center">
-
-[![Followers](https://img.shields.io/github/followers/Gudereck?label=Followers&style=for-the-badge&logo=github&color=24292f)](https://github.com/Gudereck?tab=followers)
-[![Repositórios públicos](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/Gudereck&label=Repos%20p%C3%BAblicos&query=public_repos&style=for-the-badge&logo=github&color=24292f)](https://github.com/Gudereck?tab=repositories)
-
-</div>
-
----
-
-# 🎯 Objetivo Profissional
-
-Busco uma **oportunidade de estágio ou posição júnior em desenvolvimento backend**, com foco na criação e manutenção de APIs no ecossistema **Java/Spring** (ou Node.js), e interesse em **DevOps e containerização com Docker**.
-
-<br>
-
-> ⭐ *Sempre estudando, construindo projetos e evoluindo como desenvolvedor.*
+> ⚙️ *Se dá pra fazer duas vezes, dá pra automatizar.*
