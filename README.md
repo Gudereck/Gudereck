@@ -1,9 +1,9 @@
 # 👋 Olá, sou o Gustavo de Deus
 
-🖥️ Em transição de **Suporte Técnico** para **Infraestrutura & DevOps**
-🛠️ Técnico de Suporte e Manutenção na TSI (desde 2024)
-🎓 Técnico em Informática para Internet – CEFET-MG
-🎓 Estudante de Sistemas de Informação – Anhanguera
+🖥️ Em transição de **Suporte Técnico** para **Infraestrutura & DevOps**<br>
+🛠️ Técnico de Suporte e Manutenção na TSI (desde 2024)<br>
+🎓 Técnico em Informática para Internet – CEFET-MG<br>
+🎓 Estudante de Sistemas de Informação – Anhanguera<br>
 📍 Divinópolis, MG – Brasil · aberto a vagas remotas ou em Belo Horizonte
 
 ---
