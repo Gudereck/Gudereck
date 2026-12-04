@@ -37,6 +37,7 @@ Busco uma vaga de **DevOps Jr, Cloud Jr ou estágio em infraestrutura**.
 ### Containers & Deploy
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Docker Compose](https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Caddy](https://img.shields.io/badge/Caddy-1F88C0?style=for-the-badge&logo=caddy&logoColor=white)
 ![VPS](https://img.shields.io/badge/VPS_Hostinger-673DE6?style=for-the-badge&logo=hostinger&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
@@ -57,6 +58,35 @@ Busco uma vaga de **DevOps Jr, Cloud Jr ou estágio em infraestrutura**.
 ---
 
 # 📌 Projetos em Destaque
+
+## ⭐ Vertize — ERP para lojas de moda *(em produção)*
+Sistema de gestão multiusuário e multiloja, criado para uma loja real e **publicado em produção numa VPS Linux própria, com HTTPS**. Eu cuido do ciclo inteiro: código, banco, publicação e operação.
+
+**O lado de infra:**
+- Produção sobe com **um comando via Docker Compose**; **Caddy** na frente entrega o frontend, faz proxy de `/api` e **emite e renova o certificado HTTPS sozinho**
+- Só as portas **80 e 443** ficam abertas: API e PostgreSQL não ficam expostos à internet
+- Scripts de **backup, restauração e atualização**; migrations aplicadas automaticamente ao subir (Flyway)
+- Segredos em arquivo `.env` fora do repositório
+- Isolamento entre empresas no próprio banco com **Row Level Security** do PostgreSQL
+- **Testes de integração com Testcontainers**, que sobem um PostgreSQL real em contêiner
+
+**Tecnologias:** Docker Compose, Caddy, VPS Linux, PostgreSQL 17 · Java 25 / Spring Boot 4, Vue 3.
+
+🔗 [Apresentação do projeto](https://github.com/Gudereck/Vertize-ERP)
+
+## 💼 Vertize Cobrança — vendas e cobrança porta a porta *(no ar)*
+Sistema para lojas que vendem a prazo de porta em porta: estoque, vendas parceladas, rota de cobrança e painel de administração com mensalidades por loja. **No ar em [app.vertize.tech](https://app.vertize.tech)**, rodando na minha VPS.
+
+**O lado de infra:**
+- **3 contêineres com Docker Compose**: PostgreSQL (volume persistente, sem porta exposta), API .NET (aplica as migrations ao iniciar) e **Caddy** como proxy reverso com HTTPS automático por domínio
+- Script `instalar.sh` que gera o `.env` com senhas aleatórias, constrói as imagens, sobe tudo e espera o **health check** (`/api/saude`) responder
+- `atualizar.sh` (faz backup, baixa a versão nova e reconstrói) e `backup.sh` com **retenção de 14 dias**, agendado no **cron**
+- Firewall com **ufw**, **deploy key** só de leitura para a VPS clonar o repositório, **rate limit** no login
+- Testes de integração da API e das migrations num PostgreSQL de verdade
+
+**Tecnologias:** Docker Compose, Caddy, Ubuntu/Debian, ufw, cron, PostgreSQL · .NET 10 / EF Core.
+
+🔗 [Acessar Repositório](https://github.com/Gudereck/AppdeRifeiro)
 
 ## 🧰 Caixa de Ferramentas de Suporte (PowerShell)
 Script que uso no trabalho para **diagnosticar, limpar, reparar e preparar máquinas Windows**. Checagem de saúde (SMART/desgaste do SSD, RAM, telas azuis, firewall e antivírus), **teste de rede passo a passo** que aponta onde a conexão quebra, reparo com DISM/SFC, fila de impressão, instalação e atualização de programas via **winget**, e backup/restauração de perfil.
@@ -90,7 +120,6 @@ API para controle de **ativos de TI e chamados de suporte**, nascida da rotina d
 | [Conceituar Contabilidade](https://conceituar.vercel.app) · [código](https://github.com/Gudereck/Conceituar) | Site de cliente, do desenvolvimento ao deploy e domínio | Vercel |
 | [Bixo Lab](https://bixolab.vercel.app) · [código](https://github.com/Gudereck/Bixolab) | Catálogo com pedido via WhatsApp | Vercel |
 | [Gilvan Nogueira – Advocacia](https://gilvan-nogueira.vercel.app) · [código](https://github.com/Gudereck/Gilvan-nogueira) | Site institucional | Vercel |
-| Sistema ERP *(em produção para um cliente)* · [demo](https://github.com/Gudereck/Vertize-ERP) | ERP para lojas de roupas | — |
 
 ---
 
